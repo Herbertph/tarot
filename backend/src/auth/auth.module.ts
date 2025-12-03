@@ -7,7 +7,7 @@ import { MailModule } from '../mail/mail.module';
 
 @Module({
   imports: [
-    MailModule, // aqui está o segredo!
+    MailModule, 
     MongooseModule.forFeature([
       { name: User.name, schema: UserSchema },
     ]),
